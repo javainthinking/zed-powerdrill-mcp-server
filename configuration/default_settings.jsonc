@@ -1,0 +1,7 @@
+{
+  /// Your Powerdrill User ID
+  "powerdrill_user_id": "YOUR_USER_ID",
+  /// Your Powerdrill Project API Key
+  "powerdrill_project_api_key": "YOUR_PROJECT_API_KEY",
+}
+
